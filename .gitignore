@@ -1,0 +1,24 @@
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.suo
+*.user
+*.sln.cache
+*.slnx.user
+*.slnLaunch.user
+*.pubxml
+*.nupkg
+
+# Local backups, private settings and generated files
+.local/
+.env
+.env.*
+*.pfx
+*.log
+*.tmp
+*.png
+!docs/images/*.png
+Thumbs.db
+Desktop.ini
