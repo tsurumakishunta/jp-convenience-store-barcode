@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="BarcodeTester/BarcodeTester.csproj" />
+  <Project Path="ExConvenienceStoreBarcode/ExConvenienceStoreBarcode.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+</Solution>
